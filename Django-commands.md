@@ -1,4 +1,8 @@
 # COMMANDS  
+  
+*Creating a project*  
+`django-admin startproject mysite`  
+  
 *Starting server*  
 `python manage.py runserver`  
   
